@@ -1,0 +1,109 @@
+(footprint "Zone_Chargeur"
+	(version 20260206)
+	(generator "pcbnew")
+	(layer "F.Cu")
+	(descr "Zone de module achete, colle sur la carte (double face ou colle chaude) et relie par fils courts. Contour estime : a ajuster a reception.")
+	(property "Reference" "REF**"
+		(at 17 -1.6 0)
+		(layer "F.SilkS")
+		(uuid "ee44019b-0c06-4599-8325-d5a145202b15")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "Zone_Chargeur"
+		(at 17 16.6 0)
+		(layer "F.Fab")
+		(uuid "94c49b40-c7e0-42b2-be35-7dc0be6895f6")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(fp_rect
+		(start 0 0)
+		(end 34 15)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "feaef304-cbd8-4a81-aaf6-25aee3afc412")
+	)
+	(fp_rect
+		(start 0 0)
+		(end 34 15)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "3ffc77bd-a1fc-47cd-883b-c5a64938a0a5")
+	)
+	(fp_rect
+		(start -1.6 -0.5)
+		(end 35.6 22.3)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "27b842da-711c-4802-affa-11d8cd41c7d6")
+	)
+	(fp_text user "CHARGEUR USB-C"
+		(at 17 7.5 0)
+		(layer "F.SilkS")
+		(uuid "eaa7c2e0-2a6d-4141-9d31-cd091f4a8412")
+		(effects
+			(font
+				(size 1.2 1.2)
+				(thickness 0.18)
+			)
+		)
+	)
+	(fp_text user "B+"
+		(at 24 20.9 0)
+		(layer "F.SilkS")
+		(uuid "7314640d-d08f-446e-a7db-c4f5f4820c50")
+		(effects
+			(font
+				(size 0.9 0.9)
+				(thickness 0.135)
+			)
+		)
+	)
+	(fp_text user "B-"
+		(at 30.5 20.9 0)
+		(layer "F.SilkS")
+		(uuid "720ba132-7925-45dd-b629-315b48df4710")
+		(effects
+			(font
+				(size 0.9 0.9)
+				(thickness 0.135)
+			)
+		)
+	)
+	(pad "1" thru_hole circle
+		(at 24 18.5)
+		(size 2.6 2.6)
+		(drill 1.3)
+		(layers "*.Cu" "*.Mask")
+		(uuid "9fe1fe4a-adb0-4c91-9acb-20f59c45ab93")
+	)
+	(pad "2" thru_hole circle
+		(at 30.5 18.5)
+		(size 2.6 2.6)
+		(drill 1.3)
+		(layers "*.Cu" "*.Mask")
+		(uuid "73e102c6-5c8a-4d95-9e1f-dffcd135f78e")
+	)
+)

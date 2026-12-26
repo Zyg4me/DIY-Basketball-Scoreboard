@@ -1,0 +1,5 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "ESP32")(type "KiCad")(uri "${KIPRJMOD}/lib/ESP32.kicad_sym")(options "")(descr ""))
+	(lib (name "panneau")(type "KiCad")(uri "${KIPRJMOD}/lib/panneau.kicad_sym")(options "")(descr ""))
+)
