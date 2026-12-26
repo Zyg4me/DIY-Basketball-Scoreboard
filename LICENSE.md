@@ -1,6 +1,6 @@
 # Licences
 
-Copyright © 2026 [NOM OU PSEUDO]
+Copyright © 2026 
 
 | Fichiers | Licence | Texte |
 |---|---|---|
